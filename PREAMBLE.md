@@ -29,4 +29,6 @@ In honor of the Fourteen Infallibles, peace be upon them all:
 13. Imam Hasan al-Askari, peace be upon him
 14. Imam Muhammad al-Mahdi, may God hasten his reappearance
 
+The Twelve Imams among them are the twelve princes promised from the lineage of Prophet Ismail (Ishmael).
+
 And in preparation for the coming of the Messiah and the Mahdi, may God hasten his reappearance.
